@@ -1,0 +1,69 @@
+body {
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(135deg,#0f0f0f,#1a1a1a);
+  color:white;
+}
+
+.glass{
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(20px);
+  border-radius:20px;
+  padding:40px;
+  box-shadow:0 0 30px rgba(0,0,0,0.6);
+}
+
+.logo-wrapper{
+  position:relative;
+  width:300px;
+  margin:0 auto;
+}
+
+#fireCanvas{
+  position:absolute;
+  top:-50px;
+  left:-50px;
+  width:400px;
+  height:400px;
+  z-index:1;
+}
+
+.server-logo{
+  width:100%;
+  position:relative;
+  z-index:2;
+  filter:drop-shadow(0 0 40px rgba(255,120,0,0.8));
+  animation:float 4s infinite ease-in-out;
+}
+
+@keyframes float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-15px)}
+}
+
+button{
+  padding:12px 25px;
+  border:none;
+  border-radius:12px;
+  cursor:pointer;
+  font-weight:600;
+  margin:10px;
+  transition:0.3s;
+}
+
+button:hover{transform:scale(1.1)}
+
+.green{background:#00ff88}
+.red{background:#ff4444}
+.yellow{background:#ffd000}
+
+.status-accept{color:#00ff88}
+.status-respins{color:#ff4444}
+.status-wait{color:#ffd000}
+
+footer{
+  position:fixed;
+  bottom:15px;
+  right:20px;
+  opacity:0.7;
+}

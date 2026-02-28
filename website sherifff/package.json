@@ -1,0 +1,14 @@
+{
+  "name": "phoenix-sheriff",
+  "version": "2.0.0",
+  "description": "Phoenix Romania RP Sheriff Website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "uuid": "^9.0.1"
+  }
+}
